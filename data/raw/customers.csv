@@ -1,0 +1,122 @@
+customer_id,email,full_name,city,country,signup_date
+C0001,user1@example.com,Customer 1,London,UK,2023-07-04
+C0002,user2@example.com,Customer 2,Leeds,,2023-03-18
+C0003,user3@example.com,Customer 3,London,IE,2023-04-05
+C0004,user4@example.com,Customer 4,manchester,,2022-12-12
+C0005,user5@example.com,Customer 5,Manchester,IE,2023-01-19
+C0006,user6@example.com,Customer 6,,,2023-11-29
+C0007,user7@example.com,Customer 7,,IE,2023-01-04
+C0008,user8@example.com,Customer 8,,,2022-12-01
+C0009,user9@example.com,Customer 9,Manchester,UK,2022-09-06
+C0010,user10@example.com,Customer 10, Bristol ,,2022-03-14
+C0011,user11@example.com,Customer 11, Bristol ,gb,2023-07-20
+C0012,user12@example.com,Customer 12,,,2022-06-20
+C0013,user13@example.com,Customer 13,,,2023-04-04
+C0014,user14@example.com,Customer 14, Bristol ,,2023-04-29
+C0015,user15@example.com,Customer 15,LONDON,UK,2023-11-19
+C0016,user16@example.com,Customer 16, Bristol ,,2023-02-08
+c0017,user17@example.com,Customer 17,London,GB,2022-05-10
+C0018,user18@example.com,Customer 18,Manchester,UK,2023-09-24
+C0019,user19@example.com,  Customer 19  , Bristol ,,2023-06-25
+C0020,user20@example.com,Customer 20,London,UK,2022-10-16
+C0021,user21@example.com,Customer 21, Bristol ,,2023-10-09
+C0022,user22@example.com,Customer 22,manchester,gb,2022-07-23
+C0023,bad-email-23,Customer 23,London,GB,2024-01-21
+C0024,user24@example.com,Customer 24,London,gb,2023-05-11
+C0025,user25@example.com,Customer 25,Leeds,gb,2022-12-25
+C0026,user26@example.com,Customer 26, Bristol ,IE,2024-03-22
+C0027,user27@example.com,Customer 27, Bristol ,,2023-12-09
+C0028,user28@example.com,Customer 28,London,,2023-09-22
+C0029,user29@example.com,Customer 29,,,32/13/2022
+C0030,user30@example.com,Customer 30, Bristol ,GB,2023-10-15
+C0031,user31@example.com,Customer 31,manchester,,2022-07-27
+C0032,user32@example.com,Customer 32,Manchester,IE,2022-05-17
+C0033,user33@example.com,Customer 33,manchester,GB,2023-12-19
+c0034,user34@example.com,Customer 34,,,2023-06-20
+C0035,user35@example.com,Customer 35, Bristol ,gb,2024-06-06
+C0036,user36@example.com,Customer 36, Bristol ,gb,2022-09-20
+C0037,user37@example.com,Customer 37,,UK,2022-09-09
+C0038,user38@example.com,  Customer 38  ,LONDON,UK,2024-05-17
+C0039,user39@example.com,Customer 39,Manchester,UK,2024-01-04
+C0040,user40@example.com,Customer 40,,gb,2024-06-04
+C0041,user41@example.com,Customer 41,,IE,2023-11-08
+C0042,user42@example.com,Customer 42,Leeds,gb,2024-06-17
+C0043,user43@example.com,Customer 43,Birmingham,,2023-12-30
+C0044,user44@example.com,Customer 44,Leeds,UK,2022-04-13
+C0045,user45@example.com,Customer 45,,IE,2023-04-16
+C0046,,Customer 46,Leeds,IE,2024-03-30
+C0047,user47@example.com,Customer 47,,IE,2022-02-03
+C0048,user48@example.com,Customer 48,,,2022-03-16
+C0049,user49@example.com,Customer 49,Birmingham,gb,2022-03-17
+C0050,user50@example.com,Customer 50,Manchester,,2022-07-18
+c0051,user51@example.com,Customer 51,Leeds,,2023-08-12
+C0052,user52@example.com,Customer 52, Bristol ,IE,2023-10-28
+C0053,user53@example.com,Customer 53,,GB,2023-05-26
+C0054,user54@example.com,Customer 54,Leeds,UK,2023-11-15
+C0055,user55@example.com,Customer 55,London,gb,2022-11-08
+C0056,user56@example.com,Customer 56,Birmingham,IE,2023-05-09
+C0057,user57@example.com,  Customer 57  ,LONDON,,2022-12-06
+C0058,user58@example.com,Customer 58,Birmingham,GB,32/13/2022
+C0059,user59@example.com,Customer 59,LONDON,GB,2023-05-06
+C0060,user60@example.com,Customer 60,Leeds,UK,2022-06-17
+C0061,user61@example.com,Customer 61,London,IE,2023-01-18
+C0062,user62@example.com,Customer 62,,IE,2024-04-01
+C0063,user63@example.com,Customer 63,,GB,2023-08-26
+C0064,user64@example.com,Customer 64,Birmingham,,2022-05-13
+C0065,user65@example.com,Customer 65, Bristol ,GB,2023-12-03
+C0066,user66@example.com,Customer 66,London,GB,2023-01-17
+C0067,user67@example.com,Customer 67,,gb,2022-08-03
+c0068,user68@example.com,Customer 68,Birmingham,IE,2022-10-03
+C0069,bad-email-69,Customer 69,Birmingham,UK,2022-04-20
+C0070,user70@example.com,Customer 70,London,IE,2022-12-19
+C0071,user71@example.com,Customer 71,Birmingham,,2024-02-14
+C0072,user72@example.com,Customer 72,manchester,gb,2024-03-03
+C0073,user73@example.com,Customer 73,LONDON,UK,2022-09-15
+C0074,user74@example.com,Customer 74,Birmingham,IE,2023-08-31
+C0075,user75@example.com,Customer 75,Manchester,GB,2024-05-19
+C0076,user76@example.com,  Customer 76  ,Birmingham,UK,2024-02-22
+C0077,user77@example.com,Customer 77,,GB,2022-09-28
+C0078,user78@example.com,Customer 78,,gb,2024-01-15
+C0079,user79@example.com,Customer 79,manchester,GB,2024-01-21
+C0080,user80@example.com,Customer 80,Birmingham,UK,2022-01-14
+C0081,user81@example.com,Customer 81,manchester,GB,2024-05-19
+C0082,user82@example.com,Customer 82,Leeds,IE,2023-09-06
+C0083,user83@example.com,Customer 83,Manchester,gb,2023-12-04
+C0084,user84@example.com,Customer 84,,IE,2023-12-03
+c0085,user85@example.com,Customer 85,Birmingham,,2023-12-07
+C0086,user86@example.com,Customer 86,Manchester,GB,2022-11-18
+C0087,user87@example.com,Customer 87,Birmingham,,32/13/2022
+C0088,user88@example.com,Customer 88,,gb,2023-05-17
+C0089,user89@example.com,Customer 89, Bristol ,UK,2022-02-03
+C0090,user90@example.com,Customer 90,,GB,2023-03-11
+C0091,user91@example.com,Customer 91,LONDON,GB,2023-10-30
+C0092,,Customer 92,Manchester,,2023-01-12
+C0093,user93@example.com,Customer 93,London,gb,2023-07-23
+C0094,user94@example.com,Customer 94, Bristol ,gb,2023-01-28
+C0095,user95@example.com,  Customer 95  ,Birmingham,gb,2024-05-17
+C0096,user96@example.com,Customer 96, Bristol ,UK,2023-04-25
+C0097,user97@example.com,Customer 97,,GB,2022-05-13
+C0098,user98@example.com,Customer 98,,GB,2023-02-27
+C0099,user99@example.com,Customer 99,,IE,2022-09-22
+C0100,user100@example.com,Customer 100,,,2022-06-10
+C0101,user101@example.com,Customer 101,manchester,,2023-01-27
+c0102,user102@example.com,Customer 102,manchester,IE,2023-02-23
+C0103,user103@example.com,Customer 103,London,GB,2022-01-02
+C0104,user104@example.com,Customer 104, Bristol ,gb,2022-10-09
+C0105,user105@example.com,Customer 105,Manchester,GB,2022-12-28
+C0106,user106@example.com,Customer 106,manchester,IE,2022-04-20
+C0107,user107@example.com,Customer 107,,UK,2023-10-08
+C0108,user108@example.com,Customer 108,Birmingham,GB,2022-10-04
+C0109,user109@example.com,Customer 109, Bristol ,UK,2023-01-29
+C0110,user110@example.com,Customer 110,Manchester,gb,2023-02-07
+C0111,user111@example.com,Customer 111,Leeds,GB,2024-06-17
+C0112,user112@example.com,Customer 112,LONDON,UK,2023-05-03
+C0113,user113@example.com,Customer 113,Leeds,UK,2023-11-26
+C0114,user114@example.com,  Customer 114  ,London,,2022-09-15
+C0115,bad-email-115,Customer 115, Bristol ,,2022-02-19
+C0116,user116@example.com,Customer 116,manchester,gb,32/13/2022
+C0117,user117@example.com,Customer 117,manchester,GB,2022-10-28
+C0118,user118@example.com,Customer 118,manchester,UK,2023-08-31
+c0119,user119@example.com,Customer 119,,gb,2024-05-07
+C0120,user120@example.com,Customer 120,LONDON,,2023-04-06
+C0006,user6@example.com,Customer 6,,,2023-11-29

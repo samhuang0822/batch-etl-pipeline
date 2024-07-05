@@ -2,3 +2,4 @@
 
 - 2024-06-04: chore: scaffold batch etl repository
 - 2024-06-19: chore: add project layout placeholders
+- 2024-07-05: feat(data): add messy ecommerce source csvs
