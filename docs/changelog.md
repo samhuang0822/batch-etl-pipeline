@@ -4,3 +4,4 @@
 - 2024-06-19: chore: add project layout placeholders
 - 2024-07-05: feat(data): add messy ecommerce source csvs
 - 2024-07-16: feat(spark): add shared logging and session helpers
+- 2024-07-19: feat(spark): implement raw csv bronze ingestion
