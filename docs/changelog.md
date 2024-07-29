@@ -5,3 +5,4 @@
 - 2024-07-05: feat(data): add messy ecommerce source csvs
 - 2024-07-16: feat(spark): add shared logging and session helpers
 - 2024-07-19: feat(spark): implement raw csv bronze ingestion
+- 2024-07-29: feat(spark): add silver cleaning joins and dedupe
