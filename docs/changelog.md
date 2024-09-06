@@ -7,3 +7,4 @@
 - 2024-07-19: feat(spark): implement raw csv bronze ingestion
 - 2024-07-29: feat(spark): add silver cleaning joins and dedupe
 - 2024-08-08: feat(spark): build gold analytics marts
+- 2024-09-06: feat(dq): add data quality gate for silver and gold
