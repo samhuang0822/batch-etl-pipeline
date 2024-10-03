@@ -1,0 +1,114 @@
+x-airflow-common: &airflow-common
+  build:
+    context: .
+    dockerfile: Dockerfile.airflow
+  image: batch-etl-airflow:2.9.3
+  env_file:
+    - ./config/airflow.env
+  environment: &airflow-common-env
+    AIRFLOW__CORE__EXECUTOR: LocalExecutor
+    AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres/airflow
+    AIRFLOW__CORE__FERNET_KEY: "46BKJwQjFZbbrz56g4oJYvGUbmalbklt3HbnrflhHKg="
+    AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+    AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "true"
+    BATCH_PROJECT_ROOT: /opt/batch-etl
+    BATCH_PYTHON: python
+    PYTHONPATH: /opt/batch-etl/spark
+    JAVA_HOME: /usr/lib/jvm/java-17
+  volumes:
+    - ./dags:/opt/airflow/dags
+    - ./logs:/opt/airflow/logs
+    - ./spark:/opt/batch-etl/spark
+    - ./data:/opt/batch-etl/data
+    - ./logs:/opt/batch-etl/logs
+    - ./config:/opt/batch-etl/config
+  user: "50000:0"
+  depends_on:
+    postgres:
+      condition: service_healthy
+
+services:
+  postgres:
+    image: public.ecr.aws/docker/library/postgres:16-alpine
+    container_name: betl-postgres
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airflow -d airflow"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    ports:
+      - "5433:5432"
+
+  airflow-init:
+    <<: *airflow-common
+    container_name: betl-airflow-init
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        set -e
+        airflow db migrate
+        airflow users create \
+          --username admin \
+          --password admin \
+          --firstname Alex \
+          --lastname Lee \
+          --role Admin \
+          --email alexlee0822@outlook.com || true
+    restart: "no"
+
+  airflow-webserver:
+    <<: *airflow-common
+    container_name: betl-airflow-web
+    command: webserver
+    ports:
+      - "8088:8080"
+    healthcheck:
+      test: ["CMD", "curl", "--fail", "http://localhost:8080/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    restart: unless-stopped
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+  airflow-scheduler:
+    <<: *airflow-common
+    container_name: betl-airflow-scheduler
+    command: scheduler
+    restart: unless-stopped
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+
+  spark-runner:
+    image: apache/spark:3.5.1
+    container_name: betl-spark-runner
+    user: root
+    working_dir: /opt/batch-etl
+    environment:
+      RAW_DIR: /opt/batch-etl/data/raw
+      BRONZE_DIR: /opt/batch-etl/data/bronze
+      SILVER_DIR: /opt/batch-etl/data/silver
+      GOLD_DIR: /opt/batch-etl/data/gold
+      LOG_DIR: /opt/batch-etl/logs
+      SPARK_MASTER: local[*]
+      PYTHONPATH: /opt/batch-etl/spark
+    volumes:
+      - ./spark:/opt/batch-etl/spark
+      - ./data:/opt/batch-etl/data
+      - ./logs:/opt/batch-etl/logs
+      - ./scripts:/opt/batch-etl/scripts
+    entrypoint: ["bash", "-c", "tail -f /dev/null"]
+    profiles: ["spark"]
+
+volumes:
+  postgres_data:
