@@ -10,3 +10,4 @@
 - 2024-09-06: feat(dq): add data quality gate for silver and gold
 - 2024-09-13: feat(airflow): add ecommerce batch etl dag
 - 2024-10-03: chore: add airflow docker compose stack
+- 2024-11-15: chore: add local pipeline runner scripts
