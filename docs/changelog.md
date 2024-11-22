@@ -11,3 +11,4 @@
 - 2024-09-13: feat(airflow): add ecommerce batch etl dag
 - 2024-10-03: chore: add airflow docker compose stack
 - 2024-11-15: chore: add local pipeline runner scripts
+- 2024-11-22: docs: document folder structure and dag graph
