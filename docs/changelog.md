@@ -12,3 +12,4 @@
 - 2024-10-03: chore: add airflow docker compose stack
 - 2024-11-15: chore: add local pipeline runner scripts
 - 2024-11-22: docs: document folder structure and dag graph
+- 2024-11-25: chore: pin python dependencies
