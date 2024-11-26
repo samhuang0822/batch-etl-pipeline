@@ -13,3 +13,4 @@
 - 2024-11-15: chore: add local pipeline runner scripts
 - 2024-11-22: docs: document folder structure and dag graph
 - 2024-11-25: chore: pin python dependencies
+- 2024-11-26: refactor(spark): harden flexible timestamp parsing
