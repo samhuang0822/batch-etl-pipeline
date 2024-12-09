@@ -14,3 +14,4 @@
 - 2024-11-22: docs: document folder structure and dag graph
 - 2024-11-25: chore: pin python dependencies
 - 2024-11-26: refactor(spark): harden flexible timestamp parsing
+- 2024-12-09: feat(dq): include referential integrity checks
