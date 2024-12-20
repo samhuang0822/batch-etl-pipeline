@@ -15,3 +15,4 @@
 - 2024-11-25: chore: pin python dependencies
 - 2024-11-26: refactor(spark): harden flexible timestamp parsing
 - 2024-12-09: feat(dq): include referential integrity checks
+- 2024-12-20: docs: expand interview walkthrough in readme
