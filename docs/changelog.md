@@ -18,3 +18,4 @@
 - 2024-12-20: docs: expand interview walkthrough in readme
 - 2025-01-03: chore: make airflow image install java for pyspark
 - 2025-01-23: feat(analytics): emit daily sales csv snapshot
+- 2025-01-30: fix(ingest): persist row hash for dedupe support
