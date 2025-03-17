@@ -20,3 +20,4 @@
 - 2025-01-23: feat(analytics): emit daily sales csv snapshot
 - 2025-01-30: fix(ingest): persist row hash for dedupe support
 - 2025-03-12: docs: clarify medallion layer contracts
+- 2025-03-17: chore: record bronze ingestion milestone
