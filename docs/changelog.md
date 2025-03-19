@@ -21,3 +21,4 @@
 - 2025-01-30: fix(ingest): persist row hash for dedupe support
 - 2025-03-12: docs: clarify medallion layer contracts
 - 2025-03-17: chore: record bronze ingestion milestone
+- 2025-03-19: docs: note messy date formats in raw orders
