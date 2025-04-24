@@ -22,3 +22,4 @@
 - 2025-03-12: docs: clarify medallion layer contracts
 - 2025-03-17: chore: record bronze ingestion milestone
 - 2025-03-19: docs: note messy date formats in raw orders
+- 2025-04-24: chore: record silver transform rollout
