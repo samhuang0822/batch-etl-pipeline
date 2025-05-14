@@ -24,3 +24,4 @@
 - 2025-03-19: docs: note messy date formats in raw orders
 - 2025-04-24: chore: record silver transform rollout
 - 2025-05-13: docs: clarify dag task ownership
+- 2025-05-14: chore: note airflow local executor choice
