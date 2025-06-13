@@ -26,3 +26,4 @@
 - 2025-05-13: docs: clarify dag task ownership
 - 2025-05-14: chore: note airflow local executor choice
 - 2025-05-19: docs: add quality gate failure behavior
+- 2025-06-13: chore: record gold mart publication
