@@ -30,3 +30,4 @@
 - 2025-07-17: docs: mention logs directory convention
 - 2025-07-22: chore: stabilize compose service names
 - 2025-08-27: docs: polish folder structure diagram
+- 2025-08-28: chore: note retry policy on dag tasks
