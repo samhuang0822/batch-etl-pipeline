@@ -32,3 +32,4 @@
 - 2025-08-27: docs: polish folder structure diagram
 - 2025-08-28: chore: note retry policy on dag tasks
 - 2025-09-02: docs: add local run command reminders
+- 2025-09-19: chore: capture dependency pin update
