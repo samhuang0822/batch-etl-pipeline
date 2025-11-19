@@ -34,3 +34,4 @@
 - 2025-09-02: docs: add local run command reminders
 - 2025-09-19: chore: capture dependency pin update
 - 2025-10-01: docs: tighten data layer wording
+- 2025-11-19: chore: record dq report path convention
