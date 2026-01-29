@@ -36,3 +36,4 @@
 - 2025-10-01: docs: tighten data layer wording
 - 2025-11-19: chore: record dq report path convention
 - 2025-12-26: docs: highlight graph view for interviews
+- 2026-01-29: chore: note admin bootstrap user
