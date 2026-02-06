@@ -38,3 +38,4 @@
 - 2025-12-26: docs: highlight graph view for interviews
 - 2026-01-29: chore: note admin bootstrap user
 - 2026-02-02: docs: refresh quick start section
+- 2026-02-06: chore: keep scripts executable in tree
