@@ -39,3 +39,4 @@
 - 2026-01-29: chore: note admin bootstrap user
 - 2026-02-02: docs: refresh quick start section
 - 2026-02-06: chore: keep scripts executable in tree
+- 2026-03-27: docs: final batch pipeline polish
