@@ -75,3 +75,11 @@ Airflow UI (DAG graph + task logs):
 - duplicate orders / customers
 - bad emails, negative quantities, orphan customer ids
 - inconsistent casing (`GBP`/`gbp`, `Completed`/`completed`)
+
+## Screenshots
+
+<img width="1906" height="440" alt="image" src="https://github.com/user-attachments/assets/e6142842-a225-447b-9635-481c80a2aeee" />
+<img width="1896" height="904" alt="image" src="https://github.com/user-attachments/assets/3ddcef94-d9f5-48cf-89d5-44dba54fe23e" />
+<img width="1902" height="962" alt="image" src="https://github.com/user-attachments/assets/8099c2da-bd0b-4327-9074-e0bf33f6fa35" />
+
+
